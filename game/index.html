@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KALA vs NUSA — Arena Duel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="arena-shell">
+  <h1 id="game-title">KALA <span>vs</span> NUSA</h1>
+  <canvas id="fight-canvas" width="960" height="540" aria-label="Two-player fighting game arena"></canvas>
+  <section id="controls-card" aria-label="Controls">
+    <div class="pad" id="pad-p1">
+      <h2>Player 1 — KALA</h2>
+      <p><kbd>A</kbd><kbd>D</kbd> move &nbsp; <kbd>W</kbd> jump &nbsp; <kbd>S</kbd> crouch</p>
+      <p><kbd>F</kbd> jab &nbsp; <kbd>G</kbd> heavy &nbsp; <kbd>H</kbd> special</p>
+      <p class="hint">Hold away from your rival to block.</p>
+    </div>
+    <div class="pad" id="pad-p2">
+      <h2>Player 2 — NUSA</h2>
+      <p><kbd>&larr;</kbd><kbd>&rarr;</kbd> move &nbsp; <kbd>&uarr;</kbd> jump &nbsp; <kbd>&darr;</kbd> crouch</p>
+      <p><kbd>K</kbd> jab &nbsp; <kbd>L</kbd> heavy &nbsp; <kbd>;</kbd> special</p>
+      <p class="hint">Or pick VS CPU and fight the machine brain.</p>
+    </div>
+  </section>
+  <p id="menu-hint">Press <kbd>1</kbd> for VS CPU &nbsp;·&nbsp; <kbd>2</kbd> for 2P LOCAL &nbsp;·&nbsp; <kbd>Enter</kbd> to start &nbsp;·&nbsp; <kbd>M</kbd> sound on/off</p>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
